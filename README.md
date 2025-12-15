@@ -1,6 +1,6 @@
 # Variant Calling with Deep Learning on 1000 Genomes Data
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17934865.svg)](https://doi.org/10.5281/zenodo.17934865)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 **Duration:** 60-90 minutes
@@ -354,7 +354,7 @@ If you use this project or discover new variants, please cite:
   title = {Variant Calling with Deep Learning on 1000 Genomes Data},
   author = {Research Jumpstart Community},
   year = {2025},
-  doi = {10.5281/zenodo.XXXXXXX},
+  doi = {10.5281/zenodo.17934865},
   url = {https://github.com/scttfrdmn/rj-genomics-variant-calling-tier0}
 }
 ```
